@@ -68,7 +68,7 @@ Item {
   }
 
   readonly property string icpBin:
-    (Quickshell.env("ICP_HOME") || ((Quickshell.env("HOME") || "") + "/Code/Omakeychain/src"))
+    (Quickshell.env("ICP_HOME") || ((Quickshell.env("HOME") || "") + "/Code/iCloud-Keychain-for-Omarchy"))
     + "/.venv/bin/icp"
 
   function refreshCodes() {
